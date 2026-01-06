@@ -1,0 +1,123 @@
+/* ===== RESET GENERAL ===== */
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+/* ===== CONTENEDOR PRINCIPAL ===== */
+.container {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  width: 420px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  text-align: center;
+}
+
+/* ===== LOGO ===== */
+.logo {
+  width: 180px;
+  margin-bottom: 20px;
+}
+
+/* ===== TITULO PRINCIPAL ===== */
+h1 {
+  font-size: 32px;
+  color: #222;
+  margin-bottom: 25px;
+}
+
+/* ===== INPUTS Y BOTONES GENERALES ===== */
+input,
+button {
+  width: 100%;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+
+/* ===== BLOQUE PRINCIPAL (CARGA REMITOS) ===== */
+.bloque-principal {
+  margin-bottom: 30px;
+}
+
+.bloque-principal input {
+  font-size: 17px;
+  padding: 14px;
+  margin: 8px 0;
+}
+
+.bloque-principal button {
+  font-size: 17px;
+  padding: 14px;
+  margin-top: 10px;
+  background: #0d6efd;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  border: none;
+}
+
+.bloque-principal button:hover {
+  background: #084298;
+}
+
+/* ===== SEPARADOR SUAVE ===== */
+.separador {
+  height: 2px;
+  background: linear-gradient(
+    to right,
+    transparent,
+    #fd8d0d,
+    transparent
+  );
+  margin: 30px 0;
+}
+
+
+/* ===== BLOQUE EXPORTAR (SECUNDARIO) ===== */
+
+.bloque-exportar {
+  background: transparent;
+  padding: 8px;
+  max-width: 220px;
+  margin: 0 auto;
+}
+.bloque-exportar h6 {
+  font-size: 11px;    /* título chico */
+  margin-bottom: 6px;
+  color: #555;
+}
+
+.bloque-exportar input {
+  font-size: 11px;
+  padding: 4px;
+  margin: 3px 0;
+}
+
+.bloque-exportar button {
+  font-size: 11px;
+  padding: 5px;
+  background: #6c757d;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+.fechas {
+  display: flex;
+  gap: 6px;
+}
+
+.fechas input {
+  flex: 1;
+  font-size: 12px;
+  padding: 6px;
+}
+.bloque-exportar button {
+  margin-top: 10px;
+}

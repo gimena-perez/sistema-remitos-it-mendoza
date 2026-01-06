@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>IT-MENDOZA | Remitos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+     <img src="img/logo.jpeg" class="logo">
+
+  <h1>Sistema de Remitos</h1>
+
+  <!-- CARGA REMITO -->
+  <div class="bloque-principal">
+    <input id="remito" placeholder="Remito (12 números)" maxlength="12" oninput="soloNumeros(this)">
+    <input id="dni" placeholder="DNI" maxlength="8" oninput="soloNumeros(this)">
+    <button onclick="guardar()">Guardar Remito</button>
+  </div>
+
+  <div class="separador-horizontal"></div>
+
+  <div class="separador"></div>
+
+  <!-- EXPORTAR -->
+   
+
+  <div class="bloque-exportar">
+  <h5>Exportar a Excel</h5>
+
+  <div class="fechas">
+     <h6>Desde</h6>
+    <input type="date" id="desde">
+     <h6>Hasta</h6>
+    <input type="date" id="hasta">
+  </div>
+
+
+  
+  <button onclick="exportar()">Exportar</button>
+</div>
+
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
